@@ -1,0 +1,7 @@
+streamlit
+sentence-transformers
+requests
+pandas
+folium
+streamlit-folium
+streamlit-geolocation
